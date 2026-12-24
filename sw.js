@@ -1,4 +1,4 @@
-const CACHE = "story-puzzle-v1";
+const CACHE = "story-puzzle-v2";
 const ROOT = new URL("./", self.location.href).href;
 const ASSETS = ["./", "./index.html", "./manifest.webmanifest", "./icon-180.png", "./icon-192.png", "./icon-512.png"];
 self.addEventListener("install", event => {
