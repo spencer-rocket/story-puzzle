@@ -1,0 +1,14 @@
+{
+  "name": "故事拼图 · Story Puzzle",
+  "short_name": "故事拼图",
+  "lang": "zh-CN",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f4faf8",
+  "theme_color": "#005657",
+  "icons": [
+    {"src": "./icon-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "./icon-512.png", "sizes": "512x512", "type": "image/png"}
+  ]
+}
